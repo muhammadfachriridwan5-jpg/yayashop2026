@@ -1,0 +1,9 @@
+{
+  "name": "yaya-shop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "cloudinary": "^2.7.0"
+  }
+}
